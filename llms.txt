@@ -31,13 +31,14 @@
 ## Pages
 
 - [Home](https://www.asktota.com/): what the app is, the six desks (all free to use), and an FAQ.
-- [Blog](https://www.asktota.com/blog/): sixty-nine explainers on Vedic astrology, many with a working calculator.
+- [Blog](https://www.asktota.com/blog/): seventy explainers on Vedic astrology, many with a working calculator.
 - [Privacy Policy](https://www.asktota.com/privacy.html): what is collected, who processes it, and where. Written against India's DPDP Act, 2023.
 - [Terms of Service](https://www.asktota.com/terms.html)
 - [Delete your account](https://www.asktota.com/delete-account.html)
 
 ## Explainers
 
+- [Neech bhanga raj yoga explained](https://www.asktota.com/blog/neech-bhanga-raj-yoga.html): what neecha bhanga (cancellation of debilitation) is, the classical rules from Phaladeepika and Brihat Parashara Hora Shastra, worked examples, the debilitation and exaltation sign of each planet, when cancellation becomes a raj yoga, and myths about debilitated planets.
 - [Twins and birth charts](https://www.asktota.com/blog/twins-birth-chart.html): why twins born minutes apart have different birth charts in Vedic astrology: what changes in a few minutes (lagna degree, divisional charts such as D9 and D60, dasha balance) and what does not, traditional explanations, the Dean and Kelly time twins study, and the role of environment and free will.
 - [Dhan yoga explained](https://www.asktota.com/blog/dhan-yoga.html): how Vedic astrology reads wealth: the dhana houses (1st, 2nd, 5th, 9th, 11th), what forms a dhan yoga (conjunction, mutual aspect, exchange or placement between their lords), Jupiter and Venus as wealth significators, Lakshmi yoga, strength conditions, timing through dashas, and myths.
 - [How accurate is Vedic astrology?](https://www.asktota.com/blog/how-accurate-is-vedic-astrology.html): an honest look at Vedic astrology's accuracy: the astronomical calculations versus the interpretations, controlled tests (Carlson 1985, Dean and Kelly time twins 2003, Narlikar's Indian study 2009), why readings feel accurate, and how to use astrology responsibly as a reflective tool.

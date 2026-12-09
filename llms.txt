@@ -31,13 +31,14 @@
 ## Pages
 
 - [Home](https://www.asktota.com/): what the app is, the six desks (all free to use), and an FAQ.
-- [Blog](https://www.asktota.com/blog/): seventy-three explainers on Vedic astrology, many with a working calculator.
+- [Blog](https://www.asktota.com/blog/): seventy-four explainers on Vedic astrology, many with a working calculator.
 - [Privacy Policy](https://www.asktota.com/privacy.html): what is collected, who processes it, and where. Written against India's DPDP Act, 2023.
 - [Terms of Service](https://www.asktota.com/terms.html)
 - [Delete your account](https://www.asktota.com/delete-account.html)
 
 ## Explainers
 
+- [1111 angel number meaning](https://www.asktota.com/blog/angel-number-1111.html): what the angel number 1111 (11:11) is said to mean for new beginnings, love, career and spirituality, where angel numbers come from (modern New Age numerology, popularised in the 2000s), how 1 maps to the Sun in Indian numerology, and the frequency illusion that explains repeated sightings.
 - [Pitra dosha explained](https://www.asktota.com/blog/pitra-dosha.html): what pitra (pitru) dosha means, its roots in ancestral rites (shraddha, tarpan, pitru paksha) and the curse chapters of classical texts, the chart combinations commonly cited (Sun or 9th house afflicted by Rahu or Saturn), why definitions vary, traditional remedies, and myths.
 - [Retrograde planets in the birth chart](https://www.asktota.com/blog/retrograde-planets-birth-chart.html): what natal retrograde (vakri) planets are, the astronomy of apparent retrograde motion, how often each planet is retrograde and why about seven in ten charts have at least one, why Vedic astrology gives retrograde planets chesta bala (motional strength), interpretation by planet, and myths.
 - [Venus mahadasha explained](https://www.asktota.com/blog/venus-mahadasha.html): Venus (Shukra) mahadasha in Vimshottari: 20 years, the nine antardashas and their lengths, why Venus is yogakaraka for Capricorn and Aquarius ascendants, factors that decide results, common themes (relationships, comfort, creativity, finances), remedies and myths.

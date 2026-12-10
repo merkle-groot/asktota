@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161513">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Your 2027 Wrapped | Ask Tota</title>
+  <meta name="description" content="Your year ahead from Ask Tota, read from your birth chart.">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,50,1,400..600;1,9..144,100,1,400..600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" crossorigin="anonymous">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #161513; }
+    body { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+    img, svg { display: block; }
+    .tw-load-err {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      color: #F5F1E6;
+      font: 500 13px/1.5 'IBM Plex Mono', ui-monospace, monospace;
+      text-align: center;
+    }
+  </style>
+  <link rel="stylesheet" href="life-wrapped.css?v=20261210-13">
+</head>
+<body class="is-wrapped tw-on">
+  <main id="wrapped-root"></main>
+  <noscript><p class="tw-load-err">Please enable JavaScript to open your 2027 Wrapped.</p></noscript>
+
+  <script src="life-wrapped-sky.js?v=20261205-1"></script>
+  <script src="life-wrapped.js?v=20261210-9"></script>
+  <script>
+    (function () {
+      var root = document.getElementById('wrapped-root');
+      if (!root || !window.TotaWrapped) return;
+      var preview = new URLSearchParams(location.search).has('preview');
+      fetch('tools/fixtures/wrapped-2027.json?v=20261210-1')
+        .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(function (fixture) {
+          var data = preview ? fixture.wrapped_preview : fixture.wrapped;
+          var feed = window.TotaWrapped.mount(root, data, {
+            mode: preview ? 'preview' : 'full',
+            onUnlock: function () { location.href = location.pathname; },
+          });
+          feed.setActive(true);
+        })
+        .catch(function () {
+          root.innerHTML = '<p class="tw-load-err">Could not load this Wrapped preview. Please refresh.</p>';
+        });
+    }());
+  </script>
+</body>
+</html>

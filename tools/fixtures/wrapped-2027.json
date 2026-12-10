@@ -1,0 +1,237 @@
+{
+  "wrapped_preview": {
+    "version": 1,
+    "year": 2027,
+    "name": "Ravi",
+    "cover": {
+      "headline": "Take the first three months slow. Your real momentum starts in",
+      "accent": "April.",
+      "intro": "Ravi, this is your plain-English map for 2027 — when to push forward, when to hold your cash, and the exact dates worth circling on your calendar."
+    },
+    "months": [
+      { "month": 1, "verdict": "steady" }, { "month": 2, "verdict": "careful" }, { "month": 3, "verdict": "careful" },
+      { "month": 4, "verdict": "good" }, { "month": 5, "verdict": "good" }, { "month": 6, "verdict": "steady" },
+      { "month": 7, "verdict": "steady" }, { "month": 8, "verdict": "careful" }, { "month": 9, "verdict": "steady" },
+      { "month": 10, "verdict": "careful" }, { "month": 11, "verdict": "steady" }, { "month": 12, "verdict": "good" }
+    ]
+  },
+  "wrapped": {
+    "version": 1,
+    "year": 2027,
+    "name": "Ravi",
+    "generated_at": "2026-12-02T17:10:54.000Z",
+    "cover": {
+      "headline": "Take the first three months slow. Your real momentum starts in",
+      "accent": "April.",
+      "intro": "Ravi, this is your plain-English map for 2027 — when to push forward, when to hold your cash, and the exact dates worth circling on your calendar."
+    },
+    "months": [
+      {
+        "month": 1,
+        "verdict": "steady",
+        "headline": "New income starts building after 25 January — just don’t spend it before it lands.",
+        "sky": "The first three weeks are deliberately quiet so you can clear old backlog. On 25 January, a five-month growth cycle opens for your finances (Jupiter enters your money sector until 26 June), though progress feels gradual until mid-April.",
+        "do": "Automate your savings right now and clear any half-finished projects so you have bandwidth when opportunities pick up.",
+        "avoid": "Upgrading your lifestyle or making a big purchase on the promise of future money. Wait until the cash is actually in your account."
+      },
+      {
+        "month": 2,
+        "verdict": "careful",
+        "headline": "From 6 February on, slow way down and triple-check every commitment.",
+        "sky": "Two eclipses (6 Feb solar, 20 Feb lunar) and a three-week communication mix-up stretch (Mercury backward from 10 Feb) all hit at once. Expect sudden plan changes, misread messages, and hidden fine print in shared-money conversations.",
+        "do": "Stick to your steady daily routine, confirm important agreements in writing, and give yourself extra buffer on short trips.",
+        "avoid": "Signing new contracts, launching a partnership, or mixing your savings with anyone else’s money this month."
+      },
+      {
+        "month": 3,
+        "verdict": "careful",
+        "headline": "Keep your head down until 22 March — the heavy fog clears right after.",
+        "sky": "Communication clears up on 4 March as Mercury turns forward, though a quieter, low-appetite reflective stretch runs through mid-April. 22 March brings one sharp pressure-test day around work and responsibility; after that, the friction eases noticeably.",
+        "do": "Clean up messy accounts, organize old paperwork, and treat rest as real preparation for a busy spring.",
+        "avoid": "Making permanent career or financial choices before 23 March just to escape temporary restlessness."
+      },
+      {
+        "month": 4,
+        "verdict": "good",
+        "headline": "Everything clicks into gear after 13 April — this is when your year truly opens.",
+        "sky": "On 13 April your financial growth cycle hits full speed (Jupiter turns forward), and on 19 April a warm, creative, socially generous five-month stretch begins. Conversations flow easily, doors open faster, and people are far more willing to back you.",
+        "do": "Restart the project you’ve been putting off, pitch your best ideas, and have the honest conversation you’ve been holding back.",
+        "avoid": "Letting good news turn into impulse spending. This generous stretch makes money flow in faster, but it also loosens your grip on it."
+      },
+      {
+        "month": 5,
+        "verdict": "good",
+        "headline": "Your clearest, highest-leverage month of all of 2027.",
+        "sky": "No major friction points are active this month. Your financial tailwind and your warm social stretch run together at peak strength, and even though your workload stays real, decision-makers are finally paying attention.",
+        "do": "Make your boldest financial and career moves now: close the deal, invest with a clear plan, or ask directly for what your work is worth.",
+        "avoid": "Taking on oversized debt or overpromising out of excitement. Easy momentum is great when you keep your math grounded."
+      },
+      {
+        "month": 6,
+        "verdict": "steady",
+        "headline": "Your hard work starts paying off on 3 June — just pause signing after the 11th.",
+        "sky": "On 3 June a long stretch of thankless work pressure lifts and turns into visible reward (Saturn moves into your gains sector). From 11 June Mercury loops backward, so paperwork gets messy, and on 26 June your easy five-month money boost wraps up.",
+        "do": "Have the raise, promotion, or rate-increase conversation between 3 and 10 June, and finish big financial moves before 26 June.",
+        "avoid": "Signing leases, legal papers, or binding contracts between 11 June and 5 July unless you have reviewed every line twice."
+      },
+      {
+        "month": 7,
+        "verdict": "steady",
+        "headline": "Great for relationships and pitching early on; tighten your wallet after 18 July.",
+        "sky": "Communication clears up on 5 July as Mercury moves forward again, giving you two clean weeks to connect and pitch. On 18 July a lunar eclipse kicks off a month-long stretch of three back-to-back eclipses centered squarely on your money.",
+        "do": "Book key meetings, build alliances, and send important pitches before 18 July while clarity is high.",
+        "avoid": "Jumping into any major purchase, loan, or new investment after 18 July — wait out the emotional noise."
+      },
+      {
+        "month": 8,
+        "verdict": "careful",
+        "headline": "Low-clarity month for money — park big decisions until after 17 August.",
+        "sky": "A solar eclipse on 2 August and a lunar eclipse on 17 August both hit your finances and shared obligations, while work pace slows down from 10 August (Saturn turns backward) and brings old tasks back for revision.",
+        "do": "Keep cash liquid, stick to budgets, and refine what you already launched in spring instead of chasing shiny new bets.",
+        "avoid": "Taking a loan, making a large purchase, entering a joint financial deal, or investing heavily before 17 August has passed."
+      },
+      {
+        "month": 9,
+        "verdict": "steady",
+        "headline": "Your social high wraps up on 4 September — build in real recovery time.",
+        "sky": "A six-week lower-battery stretch starts on 4 September. Nothing is broken in your life or career — your stamina simply runs lower and your fuse gets shorter when you overbook yourself.",
+        "do": "Protect two lighter weeks on your calendar, go to sleep earlier, and say no to optional commitments.",
+        "avoid": "Scheduling a high-stakes launch or picking late-night arguments with people you love when you are simply exhausted."
+      },
+      {
+        "month": 10,
+        "verdict": "careful",
+        "headline": "Paperwork and plans wobble from 8 October — wrap key tasks early.",
+        "sky": "The year’s final three-week communication mix-up runs from 8 to 29 October (Mercury backward). Your low-energy stretch lifts on 15 October, and on 20 October work temporarily asks for extra hands-on effort again.",
+        "do": "Close pending deals and sign what matters before 8 October, and back up your files, photos, and notes before the 8th.",
+        "avoid": "Switching jobs, signing property documents, or launching a brand-new venture during the middle three weeks."
+      },
+      {
+        "month": 11,
+        "verdict": "steady",
+        "headline": "A peaceful planning month until home and family momentum opens on 27 November.",
+        "sky": "From mid-October through late December your focus gently turns toward home, rest, and close family. On 27 November a major 12-month growth cycle opens for your home life and roots (Jupiter enters your home sector).",
+        "do": "Use the calm first three weeks to research, budget, and plan a move, renovation, or meaningful family conversation.",
+        "avoid": "Forcing a home project or property decision before 27 November — the pieces line up far more smoothly right after."
+      },
+      {
+        "month": 12,
+        "verdict": "good",
+        "headline": "Home luck opens wide, and a heavy year-long work weight finally lifts on 24 December.",
+        "sky": "With growth energy settled into your home life and long-term work pressure easing on 24 December (Saturn turns forward), the year ends feeling lighter. From 23 December a sharper, higher-drive chapter kicks in.",
+        "do": "Kick off the home upgrade, move, or family milestone you planned in November — you have steady backing into 2028.",
+        "avoid": "Snapping at people in impatience late in the month. Your energy jumps fast after 23 December, so pace your tone."
+      }
+    ],
+    "good": [
+      { "date": "2027-01-25", "text": "Your five-month money tailwind starts on 25 January and hits full strength from 13 April — ideal for growing savings and income." },
+      { "date": "2027-06-03", "text": "Months of quiet effort at work begin turning into visible payoff on 3 June — raises, better rates, and stronger backing." },
+      { "label": "Late Nov", "text": "Home and family luck opens wide on 27 November, making late 2027 your sweetest window for a move, upgrade, or family milestone." }
+    ],
+    "careful": [
+      { "start": "2027-02-06", "end": "2027-03-22", "text": "Your trickiest stretch of the year: plans shift, fine print hides surprises, and pressure peaks around 22 March. Keep daily work steady and hold off on big signatures." },
+      { "start": "2027-07-18", "end": "2027-08-17", "text": "Three back-to-back eclipses create emotional fog around money and shared finances. Keep your cash liquid and park loans, big buys, or joint deals until 18 August." }
+    ],
+    "question": {
+      "ask": "Will money get better?",
+      "answer": "Yes.",
+      "detail": "Real momentum begins on 25 January and hits peak strength from 13 April to 26 June — that is your prime window to earn, invest, or negotiate. Keep your cash still during the July–August dip, and you’ll keep what you built."
+    },
+    "top_month": {
+      "month": 5,
+      "line": "The clearest, strongest month of your entire year.",
+      "body": "For once, nothing in the calendar is working against you. Financial momentum and warm, supportive relationships peak at the exact same time — and the people who matter finally notice how hard you’ve been working.",
+      "do": "Use May for your biggest ask: close the deal, invest with a steady plan, pitch the ambitious project, or negotiate what you’ve earned."
+    },
+    "mercury_retrograde": {
+      "intro": "Three times in 2027, Mercury appears to loop backward in the sky. In everyday life, these are the classic three-week stretches when messages get misread, schedules slip, and fine print comes back to bite.",
+      "periods": [
+        { "start": "2027-02-10", "end": "2027-03-04" },
+        { "start": "2027-06-11", "end": "2027-07-05" },
+        { "start": "2027-10-08", "end": "2027-10-29" }
+      ],
+      "advice": "Don’t panic — just slow down. Put agreements in writing, re-read sensitive texts before hitting send, back up your phone, and use these weeks to edit and finish instead of rushing something brand new."
+    },
+    "eclipse_season": {
+      "start": "2027-07-18",
+      "end": "2027-08-17",
+      "headline": "One foggy month. Keep your money",
+      "accent": "still.",
+      "eclipses": [
+        { "date": "2027-07-18", "kind": "lunar" },
+        { "date": "2027-08-02", "kind": "solar" },
+        { "date": "2027-08-17", "kind": "lunar" }
+      ],
+      "body": "Three eclipses land within 30 days right across your finances. Think of eclipse weeks like driving in heavy mist — urgent-feeling deals rarely look the same once the sky clears.",
+      "avoid": "Skip loans, oversized purchases, risky investments, and joint money commitments until 18 August. Waiting four weeks protects months of gains."
+    },
+    "decisions": [
+      { "chip": "Raise", "title": "Ask for a raise or a better rate", "best": "3 June to 20 October — your earlier hard work becomes visible and decision-makers are finally ready to reward it.", "wait": "8 to 29 October, when emails and negotiations easily get tangled.",
+        "best_ranges": [{ "start": "2027-06-03", "end": "2027-10-20" }], "wait_ranges": [{ "start": "2027-10-08", "end": "2027-10-29" }] },
+      { "chip": "Money move", "title": "Make a big money move", "best": "13 April to 26 June — your financial clarity and momentum run at full strength.", "wait": "6 February to 22 March (high friction) and 18 July to 17 August (eclipse fog).",
+        "best_ranges": [{ "start": "2027-04-13", "end": "2027-06-26" }], "wait_ranges": [{ "start": "2027-02-06", "end": "2027-03-22" }, { "start": "2027-07-18", "end": "2027-08-17" }] },
+      { "chip": "Sign", "title": "Sign a contract or a lease", "best": "23 March to 10 June, then 18 August to 7 October — clean, low-surprise windows with clear terms.", "wait": "10 Feb–4 Mar, 11 Jun–5 Jul, 18 Jul–17 Aug, and 8–29 Oct, when hidden clauses and delays spike.",
+        "best_ranges": [{ "start": "2027-03-23", "end": "2027-06-10" }, { "start": "2027-08-18", "end": "2027-10-07" }], "wait_ranges": [{ "start": "2027-02-10", "end": "2027-03-04" }, { "start": "2027-06-11", "end": "2027-07-05" }, { "start": "2027-07-18", "end": "2027-08-17" }, { "start": "2027-10-08", "end": "2027-10-29" }] },
+      { "chip": "Big talk", "title": "Have the big talk or commit", "best": "19 April to 4 September — warmth is high, walls are lower, and people hear your actual intent.", "wait": "10 February to 4 March, when honest words can land completely sideways.",
+        "best_ranges": [{ "start": "2027-04-19", "end": "2027-09-04" }], "wait_ranges": [{ "start": "2027-02-10", "end": "2027-03-04" }] },
+      { "chip": "Launch", "title": "Launch something new", "best": "19 April to 10 June — strong visibility, helpful allies, and smooth follow-through.", "wait": "6 Feb–22 Mar, 18 Jul–17 Aug, and early October — better used for quiet prep than going public.",
+        "best_ranges": [{ "start": "2027-04-19", "end": "2027-06-10" }], "wait_ranges": [{ "start": "2027-02-06", "end": "2027-03-22" }, { "start": "2027-07-18", "end": "2027-08-17" }, { "start": "2027-10-01", "end": "2027-10-10" }] },
+      { "chip": "Home", "title": "Start a home project or sign property papers", "best": "From 27 November onward — your strongest home and property window opens and carries into 2028.", "wait": "8 to 29 October, when property paperwork and contractor timelines slip.",
+        "best_ranges": [{ "start": "2027-11-27", "end": "2027-12-31" }], "wait_ranges": [{ "start": "2027-10-08", "end": "2027-10-29" }] }
+    ],
+    "areas": [
+      { "key": "work", "tab": "Work", "label": "Work & Career", "headline": "Heavy until June. Then the payoff lands.", "body": "The first five months feel like carrying extra weight without immediate applause — keep building quietly anyway. Starting 3 June, the people who noticed your reliability begin paying it back through a raise, a bigger role, or clients who stick. Make your biggest ask between 3 June and 20 October." },
+      { "key": "money", "tab": "Money", "label": "Money & Savings", "headline": "Strong inflow from January — protect it from leaks.", "body": "New earning potential opens on 25 January and peaks from April through June. The catch this year isn’t making money, it’s letting impulsive upgrades or emotional July–August bets drain it back out. Automate your savings early — a simple system beats a bigger number." },
+      { "key": "love", "tab": "Love", "label": "Love & People", "headline": "Say the quiet part clearly, then commit.", "body": "You tend to say less than you actually feel, which leaves the people close to you guessing — and usually guessing wrong. Follow up important talks with a clear message so nothing gets lost. Between 19 April and 4 September, conversations feel warmer and easier; save big relationship decisions for that window." },
+      { "key": "home", "tab": "Home", "label": "Home & Family", "headline": "Your year finishes on warm ground at home.", "body": "Most of the year is about work and money, but on 27 November your focus shifts happily homeward. Whether it’s a move, a renovation, property paperwork, or uplifting news from a parent, the door opens cleanly in late November and stays wide open well into 2028." },
+      { "key": "energy", "tab": "Energy", "label": "Energy & Rest", "headline": "One predictable tired patch — plan around it.", "body": "From 4 September to 15 October your stamina dips and your patience gets thin, right before October’s scheduling headaches hit. Nothing is wrong; you simply need recovery after a huge spring and summer. Block two lighter weeks in September and guard your sleep. (Not medical advice.)" }
+    ],
+    "habits": [
+      { "key": "saturday", "when": "Saturdays", "text": "Work feels demanding through May. Traditionally, people slow down on Saturday evenings — lighting a small lamp and treating everyone who supports their day with extra kindness — as a reminder that steady patience beats panic." },
+      { "key": "thursday", "when": "Thursdays", "text": "Your financial luck grows through generosity and mentorship this year. Check in with a mentor or elder on Thursdays, share what you’ve learned, or wear a touch of warm yellow as a quiet cue to think long-term." },
+      { "key": "mercury", "when": "Mix-up weeks", "text": "Three times this year, treat communication like wet paint: write down verbal agreements, send a quick confirmation text, and back up your phone before the stretch begins." },
+      { "key": "eclipse", "when": "Eclipse days", "text": "Skip starting anything brand-new on eclipse days (6 Feb, 20 Feb, 18 Jul, 2 Aug, 17 Aug). Keep the day calm, eat simply, and let big choices wait 48 hours." }
+    ],
+    "verse": {
+      "lines": ["Do the work.", "Let go of the result."],
+      "source": "Bhagavad Gita 2.47, in plain words",
+      "note": "Your whole 2027 in ten words: put in honest, unhurried effort through spring without obsessing over instant applause — the reward shows up right on schedule in June."
+    },
+    "next_chapter": {
+      "date": "2028-06-13",
+      "from_lord": "Jupiter",
+      "to_lord": "Saturn",
+      "body": "Right now you’re in a two-year chapter built for exploring, earning, and expanding. On 13 June 2028, your bigger life rhythm shifts toward building something lasting, structured, and deeply yours. Come back before then and we’ll map out 2028 together."
+    },
+    "dates": [
+      { "start": "2027-01-25", "sky": "Jupiter enters Cancer, your 2nd house", "meaning": "Five-month financial growth window opens." },
+      { "start": "2027-02-06", "sky": "Solar eclipse, Capricorn 23°, on natal Saturn", "meaning": "Sensitive pressure point around shared money — go slow." },
+      { "start": "2027-02-10", "end": "2027-03-04", "sky": "Mercury backward", "meaning": "Mix-up weeks: double-check messages, plans, and paperwork." },
+      { "start": "2027-02-20", "sky": "Lunar eclipse, Leo 8°, your 3rd house", "meaning": "Short trips, siblings, and tough conversations need patience." },
+      { "start": "2027-03-01", "end": "2027-04-19", "sky": "Ketu stretch inside your Jupiter chapter", "meaning": "Seven quieter, more reflective weeks to reset." },
+      { "start": "2027-03-22", "sky": "Rahu crosses natal Saturn, Capricorn 24°", "meaning": "One sharp work-pressure day — things loosen right after." },
+      { "start": "2027-04-13", "sky": "Jupiter turns forward", "meaning": "Financial growth runs at full strength." },
+      { "start": "2027-04-19", "end": "2027-09-04", "sky": "Venus stretch inside your Jupiter chapter", "meaning": "Warm social stretch: easier ideas, love, and alliances (watch overspending)." },
+      { "start": "2027-06-03", "sky": "Saturn enters Aries, your 11th house", "meaning": "Months of quiet work start paying back visibly." },
+      { "start": "2027-06-11", "end": "2027-07-05", "sky": "Mercury backward", "meaning": "Read twice, sign after 5 July." },
+      { "start": "2027-06-26", "sky": "Jupiter enters Leo, your 3rd house", "meaning": "Your five-month easy money boost wraps up." },
+      { "start": "2027-07-18", "sky": "Lunar eclipse, Capricorn 2°, your 8th house", "meaning": "30-day low-clarity money stretch begins." },
+      { "start": "2027-08-02", "sky": "Solar eclipse, Cancer 16°, your 2nd house", "meaning": "Midpoint of the money eclipse window — stay liquid." },
+      { "start": "2027-08-10", "sky": "Saturn turns backward", "meaning": "Work slows slightly; revisit and polish older projects." },
+      { "start": "2027-08-17", "sky": "Lunar eclipse, Capricorn 30°, your 8th house", "meaning": "Low-clarity money stretch ends." },
+      { "start": "2027-09-04", "end": "2027-10-15", "sky": "Sun stretch inside your Jupiter chapter", "meaning": "Lower battery, shorter fuse — schedule lighter weeks." },
+      { "start": "2027-10-08", "end": "2027-10-29", "sky": "Mercury backward", "meaning": "Final mix-up weeks: wrap contracts before the 8th." },
+      { "start": "2027-10-15", "end": "2027-12-23", "sky": "Moon stretch inside your Jupiter chapter", "meaning": "Softer focus on family, rest, and home." },
+      { "start": "2027-10-20", "sky": "Saturn returns to Pisces, your 10th house", "meaning": "Work briefly asks for extra hands-on focus again." },
+      { "start": "2027-11-27", "sky": "Jupiter enters Virgo, your 4th house", "meaning": "Year-long home, property, and family luck begins." },
+      { "start": "2027-12-23", "sky": "Mars stretch begins inside your Jupiter chapter", "meaning": "Fresh burst of drive and decisiveness." },
+      { "start": "2027-12-24", "sky": "Saturn turns forward", "meaning": "Heavy year-long work pressure finally lifts." }
+    ],
+    "fine_print": [
+      { "label": "Your chart.", "body": "Sample chart for local testing: 15 June 1994, 12:00 pm, Bengaluru. Calculated using traditional Indian sidereal astrology (Lahiri ayanamsa) and whole-sign houses." },
+      { "label": "Your life chapters.", "body": "Think of long cycles as seasons of life: you are inside a long communication-and-craft season (2014–2031), with a two-year expansion sub-chapter running from March 2026 to June 2028." },
+      { "label": "Your rising sign.", "body": "Gemini (depends on exact birth time; before about 11:55 am it shifts to Taurus and moves each life area by one). Worth confirming your birth time with family." },
+      { "label": "A note.", "body": "For reflection, timing, and perspective — not medical, financial, or legal advice." }
+    ]
+  }
+}
